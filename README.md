@@ -42,7 +42,7 @@ Releasing a checkout redesign directly to 100% of users creates immediate revenu
 
 Benchmarked against the Flagsmith **Development** environment (`Organisation: Warrior Labs`, `Project: ReleaseGuard AI`, `Project ID: 56786`, `Environment ID: 121481`):
 
-1. **1,000-User Live SDK Benchmark** ([`backend/benchmark_1000.js`](file:///Users/nayanraj/releaseguard-ai/backend/benchmark_1000.js)):
+1. **1,000-User Live SDK Benchmark** ([`backend/benchmark_1000.js`](backend/benchmark_1000.js)):
    - **Classic (Control):** 504 (50.40%)
    - **Express (Treatment):** 496 (49.60%)
    - **Origin:** `flagsmith_remote_live: 1000` (100% evaluated via `@flagsmith/nodejs`)
