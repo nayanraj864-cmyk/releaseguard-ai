@@ -6,6 +6,10 @@
 **Secondary Track:** Track 2 — AI Agents & Feature Flags  
 **Submission Deadline:** November 29, 2026 at 8:00 PM IST
 
+**🌐 Live Demo:** https://releaseguard-ai.onrender.com  
+**📂 GitHub:** https://github.com/nayanraj864-cmyk/releaseguard-ai  
+**🗄️ Database:** Render free-tier PostgreSQL — expires December 29, 2026 (auto-fallback to embedded ACID store after expiry)
+
 ---
 
 ### 1. Short Description

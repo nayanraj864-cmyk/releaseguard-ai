@@ -6,6 +6,11 @@ Built for the **WeMakeDevs Flagsmith Toggle Wars Hackathon**
 **Primary Track:** Track 1 (Test Something Real)  
 **Secondary Track:** Track 2 (AI Agents and Feature Flags)
 
+**🌐 Live Demo:** https://releaseguard-ai.onrender.com  
+**📂 GitHub:** https://github.com/nayanraj864-cmyk/releaseguard-ai
+
+> ⚠️ **Database Note:** The Render free-tier PostgreSQL database (`releaseguard-db`) is scheduled to expire on **December 29, 2026**. After expiry the application will automatically fall back to the embedded ACID store.
+
 ---
 
 ## 🎯 Executive Summary
