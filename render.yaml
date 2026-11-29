@@ -49,3 +49,4 @@ databases:
     plan: free
     databaseName: releaseguard_dev
     user: releaseguard
+    ipAllowList: []
