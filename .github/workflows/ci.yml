@@ -1,0 +1,40 @@
+name: ReleaseGuard AI CI
+
+on:
+  push:
+    branches: [ main, "feat/**" ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install backend dependencies
+        working-directory: backend
+        run: npm ci || npm install
+
+      - name: Run backend unit tests (no production secrets required)
+        working-directory: backend
+        run: node test.js
+
+      - name: Run backend integration tests (no production secrets required)
+        working-directory: backend
+        run: node test_integration.js
+
+      - name: Install frontend dependencies
+        working-directory: frontend
+        run: npm ci || npm install
+
+      - name: Build frontend production bundle
+        working-directory: frontend
+        run: npm run build
